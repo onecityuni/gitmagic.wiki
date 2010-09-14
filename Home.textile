@@ -1,1 +1,1 @@
-Read this guide online at [[http://www-cs-students.stanford.edu/~blynn/gitmagic/]].
+"Read this guide online":http://www-cs-students.stanford.edu/~blynn/gitmagic/.
