@@ -1,1 +1,1 @@
-Welcome to the gitmagic wiki!
+Read this guide online at [[http://www-cs-students.stanford.edu/~blynn/gitmagic/]].
