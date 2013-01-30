@@ -1,7 +1,1 @@
-"Read this guide online":http://www-cs-students.stanford.edu/~blynn/gitmagic/.
-
-To compile from source, you'll need the following dependencies, which I was able to install via "MacPorts":http://macports.org/ on my Macintosh. MMV. - "DavidR":http://github.com/al-the-x
-
-* Docbook XML (docbook-xml)
-* xmlto (xmlto, docbook-xsl)
-* asciidoc (asciidoc)
+Read this guide online at [[http://www-cs-students.stanford.edu/~blynn/gitmagic/]].
